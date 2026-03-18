@@ -12,12 +12,11 @@ The project was developed in the context of a bachelor's thesis and is presented
 - Machine learning model training and evaluation
 
 ## Repository Structure
-- 
-otebooks/ exploratory notebooks and pipeline steps
-- src/ future Python modules for reusable code
-- data/ raw and processed data
-- esults/ figures, tables, and evaluation outputs
-- docs/ additional project documentation
+- `notebooks/`: exploratory notebooks and pipeline steps
+- `src/`: future Python modules for reusable code
+- `data/`: raw and processed data
+- `results/`: figures, tables, and evaluation outputs
+- `docs/`: additional project documentation
 
 ## Technologies
 Python, pandas, NumPy, scikit-learn, Jupyter Notebook, matplotlib
@@ -25,7 +24,7 @@ Python, pandas, NumPy, scikit-learn, Jupyter Notebook, matplotlib
 ## Main Notebook
 The main workflow is contained in:
 
-otebooks/main_pipeline.ipynb
+`notebooks/main_pipeline.ipynb`
 
 ## Future Improvements
 - Refactor reusable logic into Python modules
